@@ -1,1 +1,395 @@
-PLACEHOLDER_INDEX
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Arthur Jeremie NADJO YOUMBI — Digital Product Manager · Data Analyst · Web Developer. Transformer la donnée et la stratégie produit en résultats mesurables." />
+  <title>Arthur Jeremie NADJO YOUMBI | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo" data-target="home">AN<span>.</span></a>
+      <div class="nav-links" id="navLinks">
+        <button type="button" class="nav-btn active" data-target="home">Accueil</button>
+        <button type="button" class="nav-btn" data-target="impact">Impact</button>
+        <button type="button" class="nav-btn" data-target="experience">Expérience</button>
+        <button type="button" class="nav-btn" data-target="skills">Compétences</button>
+        <button type="button" class="nav-btn nav-cta" data-target="contact">Contact</button>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu"><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <button type="button" class="nav-btn" data-target="home">Accueil</button>
+    <button type="button" class="nav-btn" data-target="impact">Impact</button>
+    <button type="button" class="nav-btn" data-target="experience">Expérience</button>
+    <button type="button" class="nav-btn" data-target="skills">Compétences</button>
+    <button type="button" class="nav-btn" data-target="contact">Contact</button>
+  </div>
+
+  <main id="app">
+    <section class="view active" id="view-home" data-view="home">
+      <div class="hero">
+        <canvas id="particles" aria-hidden="true"></canvas>
+        <div class="hero-content">
+          <p class="hero-label">Digital Product Manager · Data Analyst · Web Developer</p>
+          <h1 class="hero-title"><span class="typewriter" id="typewriter"></span></h1>
+          <p class="hero-tagline">
+            Transformer la donnée et la stratégie produit<br />
+            en résultats <span class="accent">mesurables</span>
+          </p>
+          <div class="hero-actions">
+            <button type="button" class="btn btn-primary" data-target="impact">Découvrir mon impact</button>
+            <button type="button" class="btn btn-ghost" data-target="experience">Voir mon parcours</button>
+          </div>
+          <div class="hero-stats">
+            <div class="stat">
+              <span class="stat-num" data-target-num="3">0</span>
+              <span class="stat-label">Rôles (Produit · Data · Web)</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num" style="font-size:1.15rem; letter-spacing:-.01em;">Now</span>
+              <span class="stat-label">Disponible immédiatement</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num" style="font-size:1.15rem; letter-spacing:-.01em;">🌍</span>
+              <span class="stat-label">Remote-ready worldwide</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="view" id="view-impact" data-view="impact">
+      <div class="view-inner">
+        <div class="section-header">
+          <span class="section-tag">01 — Impact</span>
+          <h2>Ce que j'apporte</h2>
+          <p>Trois leviers concrets pour accélérer les décisions produit, la data et le delivery technique.</p>
+        </div>
+        <div class="cards">
+          <article class="card glass">
+            <div class="card-icon">01</div>
+            <h3>Product Management data-driven</h3>
+            <p>Roadmap produit alignée business/tech, coordination cross-fonctionnelle et suivi KPI pour des livraisons orientées résultats.</p>
+            <ul>
+              <li>Roadmap produit alignée business/tech</li>
+              <li>Coordination cross-fonctionnelle</li>
+              <li>Documentation stratégique & briefs exécutifs</li>
+              <li>Suivi KPI & données comportementales</li>
+            </ul>
+          </article>
+          <article class="card glass">
+            <div class="card-icon">02</div>
+            <h3>Data & Analytics</h3>
+            <p>De la donnée brute aux insights actionnables : nettoyage, dashboards et vulgarisation pour équipes non-techniques.</p>
+            <ul>
+              <li>Nettoyage et analyse de datasets</li>
+              <li>Dashboards & visualisations (Tableau, Excel/Sheets)</li>
+              <li>SQL, R, Google Analytics</li>
+              <li>Vulgarisation pour équipes non-techniques</li>
+            </ul>
+          </article>
+          <article class="card glass">
+            <div class="card-icon">03</div>
+            <h3>Développement Web</h3>
+            <p>Front-end solide, maintenance et perspective full-stack business ⇄ technique pour livrer vite et proprement.</p>
+            <ul>
+              <li>HTML / CSS / JavaScript</li>
+              <li>Frameworks modernes</li>
+              <li>Maintenance & diagnostic PC (HW/SW)</li>
+              <li>Perspective full-stack business ⇄ technique</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="view" id="view-experience" data-view="experience">
+      <div class="view-inner chine-view">
+        <div class="section-header">
+          <span class="section-tag">02 — Expérience</span>
+          <h2>Parcours & missions</h2>
+          <p>Des rôles opérationnels où j'ai relié produit, data et exécution.</p>
+        </div>
+
+        <div class="chine-block">
+          <h3 class="block-title">Timeline interactive</h3>
+          <p class="block-sub">Cliquez sur une étape pour afficher les détails et les chiffres clés.</p>
+          <div class="tl-tabs">
+            <button type="button" class="tl-tab active" data-tl="1">1 · Starnews Mobile</button>
+            <button type="button" class="tl-tab" data-tl="2">2 · Alu BTS</button>
+          </div>
+          <div class="tl-panels">
+            <div class="tl-panel active" id="tl-1">
+              <div class="tl-panel-grid">
+                <div>
+                  <h4>Assistant Product Manager & Executive Chief of Staff</h4>
+                  <p>Starnews Mobile · Douala (hybride/remote) · Fév 2025 – Présent</p>
+                  <ul class="tl-list">
+                    <li>Co-définition & suivi de la roadmap produit</li>
+                    <li>Pilotage d'initiatives cross-fonctionnelles</li>
+                    <li>Rapports de performance, briefs stratégiques, scoping produit</li>
+                    <li>Suivi KPI & données comportementales</li>
+                    <li>Support exécutif au C-level</li>
+                  </ul>
+                </div>
+                <div class="tl-metrics">
+                  <div class="metric"><span class="metric-val">Roadmap</span><span class="metric-lbl">co-pilotée</span></div>
+                  <div class="metric"><span class="metric-val">C-level</span><span class="metric-lbl">reporting</span></div>
+                  <div class="metric"><span class="metric-val">KPI</span><span class="metric-lbl">driven</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="tl-panel" id="tl-2">
+              <div class="tl-panel-grid">
+                <div>
+                  <h4>Assistant Data Analyst</h4>
+                  <p>Alu BTS · Cameroun</p>
+                  <ul class="tl-list">
+                    <li>Collecte, nettoyage, analyse de datasets</li>
+                    <li>Dashboards & visualisations</li>
+                    <li>Interprétation pour équipes non-techniques</li>
+                    <li>Optimisation pipelines & workflows de reporting</li>
+                  </ul>
+                </div>
+                <div class="tl-metrics">
+                  <div class="metric"><span class="metric-val">Datasets</span><span class="metric-lbl">structurés</span></div>
+                  <div class="metric"><span class="metric-val">Dashboards</span><span class="metric-lbl">livrés</span></div>
+                  <div class="metric"><span class="metric-val">Reporting</span><span class="metric-lbl">optimisé</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="chine-block">
+          <h3 class="block-title">Types de missions</h3>
+          <p class="block-sub">Profils d'interventions où je crée le plus de valeur.</p>
+          <div class="opp-grid" id="oppGrid">
+            <article class="opp-card glass" data-company="product">
+              <div class="opp-badge">Produit</div>
+              <h4>Product Management</h4>
+              <p class="opp-sector">Roadmap · KPI · Coordination</p>
+              <p>Aligner business et tech, prioriser, documenter et suivre les résultats produit.</p>
+              <div class="opp-tags"><span>Trello</span><span>Notion</span><span>Jira</span></div>
+              <button type="button" class="btn btn-ghost btn-sm opp-btn" data-case="product">Voir le détail</button>
+            </article>
+            <article class="opp-card glass" data-company="data">
+              <div class="opp-badge">Data</div>
+              <h4>Data Analytics</h4>
+              <p class="opp-sector">Dashboards · SQL · Reporting</p>
+              <p>Transformer des datasets en décisions : SQL, viz et reporting actionnable.</p>
+              <div class="opp-tags"><span>SQL</span><span>Tableau</span><span>GA</span></div>
+              <button type="button" class="btn btn-ghost btn-sm opp-btn" data-case="data">Voir le détail</button>
+            </article>
+            <article class="opp-card glass" data-company="web">
+              <div class="opp-badge">Tech</div>
+              <h4>Web Development</h4>
+              <p class="opp-sector">Front / Back · Maintenance</p>
+              <p>Interfaces et outils web, diagnostic et maintenance HW/SW pour des livraisons stables.</p>
+              <div class="opp-tags"><span>HTML/CSS/JS</span><span>VS Code</span></div>
+              <button type="button" class="btn btn-ghost btn-sm opp-btn" data-case="web">Voir le détail</button>
+            </article>
+            <article class="opp-card glass" data-company="cos">
+              <div class="opp-badge">Ops</div>
+              <h4>Support exécutif / Chief of Staff</h4>
+              <p class="opp-sector">Opérations · Priorités</p>
+              <p>Structurer les priorités C-level, briefs, suivi d'initiatives et reporting de performance.</p>
+              <div class="opp-tags"><span>Notion</span><span>Slack</span><span>Workspace</span></div>
+              <button type="button" class="btn btn-ghost btn-sm opp-btn" data-case="cos">Voir le détail</button>
+            </article>
+          </div>
+        </div>
+
+        <div class="chine-block">
+          <h3 class="block-title">Preuves de compétences</h3>
+          <p class="block-sub">Mockups CSS : aperçus de livrables data, produit et reporting.</p>
+          <div class="mockups">
+            <div class="phone">
+              <div class="phone-notch"></div>
+              <div class="phone-screen">
+                <div class="ig-header"><span class="ig-avatar"></span><span class="ig-name">kpi.snapshot</span></div>
+                <div class="ig-post" style="background: linear-gradient(135deg, #1a1a2e, #16213e);"></div>
+                <div class="ig-stats">
+                  <div class="ig-stat"><strong id="countLikes">0</strong> j'aime</div>
+                  <div class="ig-stat"><strong id="countViews">0</strong> vues</div>
+                </div>
+                <div class="ig-caption">Campagne Visibilité · ROI +260%</div>
+              </div>
+            </div>
+            <div class="phone">
+              <div class="phone-notch"></div>
+              <div class="phone-screen">
+                <div class="tk-header">Ads Performance</div>
+                <div class="tk-chart">
+                  <div class="bar" style="--h:40%"></div>
+                  <div class="bar" style="--h:65%"></div>
+                  <div class="bar" style="--h:55%"></div>
+                  <div class="bar" style="--h:90%"></div>
+                  <div class="bar" style="--h:75%"></div>
+                  <div class="bar" style="--h:100%"></div>
+                </div>
+                <div class="tk-kpis">
+                  <div><span class="tk-kpi-val">4.2%</span><span class="tk-kpi-lbl">CTR</span></div>
+                  <div><span class="tk-kpi-val">5.5k</span><span class="tk-kpi-lbl">CPA</span></div>
+                  <div><span class="tk-kpi-val">+290%</span><span class="tk-kpi-lbl">ROI</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="desktop-mock">
+              <div class="desktop-bar"><span></span><span></span><span></span></div>
+              <div class="desktop-body">
+                <div class="dash-row">
+                  <div class="dash-card"><span class="dash-label">ROI Global</span><span class="dash-val cyan">291%</span></div>
+                  <div class="dash-card"><span class="dash-label">CTR Moyen</span><span class="dash-val">4.0%</span></div>
+                  <div class="dash-card"><span class="dash-label">Conversions</span><span class="dash-val">188</span></div>
+                </div>
+                <div class="dash-chart-line">
+                  <svg viewBox="0 0 200 60" preserveAspectRatio="none" aria-hidden="true">
+                    <polyline points="0,50 30,42 60,45 90,28 120,32 150,15 180,18 200,8" fill="none" stroke="#00f3ff" stroke-width="2"/>
+                  </svg>
+                </div>
+                <p class="dash-caption">Mini-dashboard — preuve de résultats KPI</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="chine-block">
+          <h3 class="block-title">Éducation & certifications</h3>
+          <p class="block-sub">Formations et diplômes qui structurent mon profil produit · data · web.</p>
+          <div class="opp-grid">
+            <article class="opp-card glass">
+              <div class="opp-badge">2026</div>
+              <h4>Google Professional Certificate — Data Analytics</h4>
+              <p class="opp-sector">Google / Coursera</p>
+              <p>Certification professionnelle en analyse de données.</p>
+            </article>
+            <article class="opp-card glass">
+              <div class="opp-badge">2022</div>
+              <h4>Web Development Training</h4>
+              <p class="opp-sector">Precome Engineering</p>
+              <p>Formation développement web front & fondamentaux.</p>
+            </article>
+            <article class="opp-card glass">
+              <div class="opp-badge">2025</div>
+              <h4>Computer Maintenance & IT Support</h4>
+              <p class="opp-sector">Home Informatics</p>
+              <p>Maintenance matérielle et support IT (HW/SW).</p>
+            </article>
+            <article class="opp-card glass">
+              <div class="opp-badge">2023</div>
+              <h4>Baccalauréat Série C</h4>
+              <p class="opp-sector">Collège Catholique Saint Charles Borromeo, Douala</p>
+              <p>Diplôme secondaire scientifique.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="view" id="view-skills" data-view="skills">
+      <div class="view-inner">
+        <div class="section-header">
+          <span class="section-tag">03 — Compétences</span>
+          <h2>Stack technique & métier</h2>
+          <p>Des outils au service du business, pas l'inverse.</p>
+        </div>
+        <div class="skills-grid">
+          <div class="skill">
+            <div class="skill-header"><span>Product Management</span><span class="skill-pct">88%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill-header"><span>KPI & Reporting</span><span class="skill-pct">92%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="92"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill-header"><span>SQL</span><span class="skill-pct">90%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill-header"><span>Tableau / Data Viz</span><span class="skill-pct">85%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill-header"><span>Google Analytics</span><span class="skill-pct">80%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill-header"><span>HTML / CSS / JS</span><span class="skill-pct">85%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill-header"><span>R</span><span class="skill-pct">70%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill-header"><span>Excel / Google Sheets</span><span class="skill-pct">90%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+          </div>
+        </div>
+
+        <div style="margin-top: 3rem; text-align: center;">
+          <h3 class="block-title" style="margin-bottom: 1rem;">Outils</h3>
+          <div class="opp-tags" style="justify-content: center; flex-wrap: wrap; gap: .5rem;">
+            <span style="padding:.4rem .85rem; border-radius:999px; background:var(--glass); border:1px solid var(--glass-border); font-size:.85rem;">Trello</span>
+            <span style="padding:.4rem .85rem; border-radius:999px; background:var(--glass); border:1px solid var(--glass-border); font-size:.85rem;">Notion</span>
+            <span style="padding:.4rem .85rem; border-radius:999px; background:var(--glass); border:1px solid var(--glass-border); font-size:.85rem;">Jira</span>
+            <span style="padding:.4rem .85rem; border-radius:999px; background:var(--glass); border:1px solid var(--glass-border); font-size:.85rem;">Google Analytics</span>
+            <span style="padding:.4rem .85rem; border-radius:999px; background:var(--glass); border:1px solid var(--glass-border); font-size:.85rem;">Tableau</span>
+            <span style="padding:.4rem .85rem; border-radius:999px; background:var(--glass); border:1px solid var(--glass-border); font-size:.85rem;">SQL</span>
+            <span style="padding:.4rem .85rem; border-radius:999px; background:var(--glass); border:1px solid var(--glass-border); font-size:.85rem;">Excel</span>
+            <span style="padding:.4rem .85rem; border-radius:999px; background:var(--glass); border:1px solid var(--glass-border); font-size:.85rem;">Google Sheets</span>
+            <span style="padding:.4rem .85rem; border-radius:999px; background:var(--glass); border:1px solid var(--glass-border); font-size:.85rem;">VS Code</span>
+            <span style="padding:.4rem .85rem; border-radius:999px; background:var(--glass); border:1px solid var(--glass-border); font-size:.85rem;">Slack</span>
+            <span style="padding:.4rem .85rem; border-radius:999px; background:var(--glass); border:1px solid var(--glass-border); font-size:.85rem;">Google Workspace</span>
+            <span style="padding:.4rem .85rem; border-radius:999px; background:var(--glass); border:1px solid var(--glass-border); font-size:.85rem;">PC Diagnostics (HW/SW)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="view" id="view-contact" data-view="contact">
+      <div class="view-inner contact-view">
+        <div class="footer-cta">
+          <h2>Je ne viens pas seulement livrer des features.</h2>
+          <p>
+            Je viens installer des systèmes produit & data<br />
+            qui prouvent les résultats — full-time, part-time ou contrat.
+          </p>
+          <div class="footer-actions">
+            <a href="mailto:james@starnewsmobile.com" class="btn btn-primary">Écrire un email</a>
+            <a href="https://linkedin.com/in/nadjo-youmbi" target="_blank" rel="noopener" class="btn btn-ghost">LinkedIn</a>
+          </div>
+          <p class="footer-status"><span class="dot"></span> Disponible immédiatement · Douala, Cameroun · Remote Ready</p>
+          <p style="margin-top:1.25rem; font-size:.88rem; color:var(--text-muted);">
+            Français (courant) · Anglais (intermédiaire)<br />
+            Ouvert aux équipes internationales.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="case-modal" id="caseModal" hidden>
+    <div class="case-modal-backdrop" id="caseClose"></div>
+    <div class="case-modal-box glass">
+      <button type="button" class="case-close" id="caseCloseBtn" aria-label="Fermer">×</button>
+      <div id="caseContent"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
