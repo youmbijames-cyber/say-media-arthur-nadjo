@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trade Proposal: Lakers Acquire PJ Washington and Goga Bitadze | NBA Analysis</title>
+  <meta name="description" content="Feasible 3-team trade proposal: Lakers get PJ Washington and Goga Bitadze by sending Hardy, Sexton, Vanderbilt and two second-round picks. Post-trade depth chart.">
+  <style>
+    :root {
+      --purple: #552583;
+      --gold: #FDB927;
+      --dark: #0d0d0d;
+      --card: #1a1a1a;
+      --text: #f0f0f0;
+      --muted: #a0a0a0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: var(--dark);
+      color: var(--text);
+      line-height: 1.65;
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 0 16px 60px;
+    }
+    header {
+      background: linear-gradient(135deg, var(--purple), #1a0a2e);
+      padding: 28px 20px;
+      margin: 0 -16px 32px;
+      border-bottom: 4px solid var(--gold);
+    }
+    .logo {
+      font-weight: 800;
+      font-size: 1.1rem;
+      color: var(--gold);
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+    h1 {
+      font-size: 1.85rem;
+      margin: 12px 0 8px;
+      line-height: 1.25;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    .tag {
+      display: inline-block;
+      background: var(--gold);
+      color: #111;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 4px;
+      margin-right: 8px;
+      text-transform: uppercase;
+    }
+    h2 {
+      color: var(--gold);
+      font-size: 1.35rem;
+      margin: 36px 0 14px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid #333;
+    }
+    p { margin-bottom: 1.1em; }
+    .trade-box {
+      background: var(--card);
+      border: 1px solid #333;
+      border-radius: 12px;
+      padding: 22px;
+      margin: 24px 0;
+    }
+    .teams {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 12px;
+    }
+    @media (max-width: 700px) { .teams { grid-template-columns: 1fr; } }
+    .team {
+      background: #111;
+      border-radius: 8px;
+      padding: 14px;
+    }
+    .team h3 {
+      font-size: 0.95rem;
+      margin-bottom: 10px;
+      color: var(--gold);
+    }
+    .team ul { list-style: none; }
+    .team li {
+      padding: 5px 0;
+      border-bottom: 1px solid #222;
+      font-size: 0.9rem;
+    }
+    .team li:last-child { border-bottom: none; }
+    .arrow {
+      text-align: center;
+      font-size: 1.8rem;
+      color: var(--gold);
+      margin: 12px 0;
+    }
+    .depth {
+      background: var(--card);
+      border-radius: 12px;
+      overflow: hidden;
+      margin: 24px 0;
+      border: 1px solid #333;
+    }
+    .depth-header {
+      background: var(--purple);
+      padding: 14px 18px;
+      font-weight: 700;
+      font-size: 1.1rem;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .depth-header span {
+      background: var(--gold);
+      color: #111;
+      font-size: 0.7rem;
+      padding: 2px 8px;
+      border-radius: 3px;
+    }
+    .starters, .bench {
+      padding: 18px;
+    }
+    .starters h4, .bench h4 {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--muted);
+      margin-bottom: 12px;
+    }
+    .lineup {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 8px;
+      text-align: center;
+    }
+    @media (max-width: 560px) {
+      .lineup { grid-template-columns: repeat(3, 1fr); }
+    }
+    .player {
+      background: #111;
+      border-radius: 8px;
+      padding: 12px 6px;
+      border: 1px solid #2a2a2a;
+    }
+    .player .pos {
+      font-size: 0.7rem;
+      color: var(--gold);
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+    .player .name {
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+    .bench-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    @media (max-width: 500px) { .bench-grid { grid-template-columns: 1fr; } }
+    .role-card {
+      background: #111;
+      border-radius: 8px;
+      padding: 14px;
+      border-left: 4px solid var(--gold);
+    }
+    .role-card .role {
+      font-size: 0.75rem;
+      color: var(--gold);
+      font-weight: 700;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+    .role-card .names {
+      font-weight: 600;
+    }
+    .role-card .desc {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+    .highlight {
+      background: rgba(253, 185, 39, 0.08);
+      border-left: 3px solid var(--gold);
+      padding: 14px 16px;
+      margin: 20px 0;
+      border-radius: 0 8px 8px 0;
+    }
+    footer {
+      margin-top: 50px;
+      padding-top: 20px;
+      border-top: 1px solid #333;
+      color: var(--muted);
+      font-size: 0.85rem;
+      text-align: center;
+    }
+    a { color: var(--gold); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Lakers Trade Desk</div>
+    <h1>Trade Proposal: Lakers Acquire PJ Washington and Goga Bitadze</h1>
+    <div class="meta">
+      <span class="tag">Analysis</span>
+      <span>December 16, 2026 · Feasible 3-team proposal</span>
+    </div>
+  </header>
+
+  <p>The Lakers continue to sit near the top of the West, but the frontcourt still lacks a true two-way wing and reliable backup center depth behind Walker Kessler. PJ Washington (Dallas) and Goga Bitadze (Orlando) fill those exact gaps: a versatile 6’7”–6’8” forward who can switch and stretch the floor, and a physical, switchable backup five on an expiring deal.</p>
+
+  <p>Here is a clean, salary-matching three-team structure that uses the same core Lakers assets as previous proposals while giving both Dallas and Orlando usable pieces and draft capital.</p>
+
+  <h2>The Proposed Trade</h2>
+
+  <div class="trade-box">
+    <div class="teams">
+      <div class="team">
+        <h3>Los Angeles Lakers send</h3>
+        <ul>
+          <li>Jaden Hardy</li>
+          <li>Collin Sexton</li>
+          <li>Jarred Vanderbilt</li>
+          <li>2 second-round picks</li>
+        </ul>
+      </div>
+      <div class="team">
+        <h3>Dallas Mavericks send</h3>
+        <ul>
+          <li>PJ Washington</li>
+        </ul>
+      </div>
+      <div class="team">
+        <h3>Orlando Magic send</h3>
+        <ul>
+          <li>Goga Bitadze</li>
+        </ul>
+      </div>
+    </div>
+    <div class="arrow">↓</div>
+    <p style="text-align:center;font-size:0.9rem;color:var(--muted);margin:0">
+      Approximate structure: Lakers outgoing ~$27.8M → incoming Washington (~$19.8M) + Bitadze (~$7.6M) = ~$27.4M. Salary matches cleanly. Picks and secondary players can be redistributed between Dallas and Orlando to balance the deal.
+    </p>
+  </div>
+
+  <div class="highlight">
+    <strong>Why this works:</strong> Hardy (~$6M) + Sexton (~$9.4M) + Vanderbilt (~$12.4M) ≈ $27.8M. Washington ($19.8M) + Bitadze ($7.6M) ≈ $27.4M. Near-perfect matching. Dallas sheds a sizable long-term contract and gets backcourt help + defense + picks. Orlando moves an expiring big and can take a combination of salary, a guard, or draft capital. The Lakers add a starting-caliber forward and a solid backup center without touching the core.
+  </div>
+
+  <p>Exact distribution of the outgoing Lakers players and the two second-rounders can be adjusted (for example one second to Dallas, one to Orlando, or one player routed differently) depending on which side needs the extra salary relief or roster spot.</p>
+
+  <h2>Lakers Post-Trade Depth Chart</h2>
+
+  <p>Updated rotation with Washington slotted into the starting five and Bitadze as the primary backup five.</p>
+
+  <div class="depth">
+    <div class="depth-header">
+      Starting Five <span>Post-Trade</span>
+    </div>
+    <div class="starters">
+      <h4>Starting Lineup</h4>
+      <div class="lineup">
+        <div class="player">
+          <div class="pos">PG / Creator</div>
+          <div class="name">Luka Dončić</div>
+        </div>
+        <div class="player">
+          <div class="pos">SG</div>
+          <div class="name">Austin Reaves</div>
+        </div>
+        <div class="player">
+          <div class="pos">SF / POA</div>
+          <div class="name">Matisse Thybulle</div>
+        </div>
+        <div class="player">
+          <div class="pos">PF</div>
+          <div class="name">PJ Washington</div>
+        </div>
+        <div class="player">
+          <div class="pos">C</div>
+          <div class="name">Walker Kessler</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="bench" style="border-top:1px solid #333;">
+      <h4>Bench & Key Roles</h4>
+      <div class="bench-grid">
+        <div class="role-card">
+          <div class="role">Primary Ball Handler</div>
+          <div class="names">Sandro Mamukelashvili (Mamu)</div>
+          <div class="desc">Secondary creation, pick-and-roll, stretch big. Remains the main organizer when Luka and Reaves sit.</div>
+        </div>
+        <div class="role-card">
+          <div class="role">Scorers + POA Defense</div>
+          <div class="names">Cameron Carr · Quentin Grimes</div>
+          <div class="desc">Bench scoring punch and on-ball pressure. Grimes’ experience pairs with Carr’s athleticism.</div>
+        </div>
+        <div class="role-card">
+          <div class="role">Backup Center</div>
+          <div class="names">Goga Bitadze</div>
+          <div class="desc">Physical, switchable, rim-running five. Ideal 18–22 minute complement to Kessler on an expiring deal.</div>
+        </div>
+        <div class="role-card">
+          <div class="role">Wings / Versatility</div>
+          <div class="names">Jake LaRavia · Adou Thiero · Ziaire Williams</div>
+          <div class="desc">Size, shooting, and multi-position defense off the bench. LaRavia and Ziaire handle most wing minutes; Thiero for energy.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <h2>Impact Analysis</h2>
+
+  <p><strong>For the Lakers:</strong> Washington gives them a true two-way forward who can start next to Kessler, switch onto wings, and space the floor. Bitadze stabilizes the backup center minutes without a long-term commitment. The cost (Hardy, Sexton, Vanderbilt + two seconds) is meaningful but does not touch Luka, Reaves, Kessler or the young wings the front office wants to keep developing.</p>
+
+  <p><strong>For Dallas:</strong> Moving Washington’s four-year extension creates flexibility. In return they can receive a combination of scoring guards, a defensive forward, and draft capital — useful pieces while they continue shaping the roster around their own stars.</p>
+
+  <p><strong>For Orlando:</strong> Bitadze is on an expiring contract. Trading him for salary relief, a useful rotation player, or a second-round pick helps manage the apron and opens minutes for younger bigs.</p>
+
+  <p>The three-team format keeps the salary match tight and allows each side to walk away with something they actually need rather than forced contracts.</p>
+
+  <h2>Conclusion</h2>
+
+  <p>This proposal upgrades the Lakers’ starting frontcourt with a versatile forward and adds a competent backup center, while staying within a realistic outgoing package. The depth chart becomes clearer: Luka and Reaves still run the offense, Thybulle handles primary POA duties, Washington starts at the four, Kessler anchors the five, and Bitadze + Mamu + the young wings form a functional second unit.</p>
+
+  <p>If Dallas and Orlando are open to a three-team framework, the numbers line up cleanly and the basketball fit for Los Angeles is strong.</p>
+
+  <footer>
+    Analysis / trade proposal · Style inspired by Basket USA / Yahoo Sports formats<br>
+    Depth chart: Luka – Reaves – Thybulle – PJ Washington – Kessler<br>
+    <a href="https://github.com/youmbijames-cyber/say-media-arthur-nadjo">Source site</a>
+  </footer>
+</body>
+</html>
